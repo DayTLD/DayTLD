@@ -31,11 +31,32 @@ Hi! I'm Daylin López and I'm currently pursuing a B.S. in Business Information 
 
 <!--
 ![Blender](https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white&cacheSeconds=F5792A)
+-->
+
 
 ---
-### 🌐 Socials:
+### ✍️ Let's connect!
 
-![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0ZGRkZGRiIgZD0iTTE5IDNINWMtMS4xIDAtMiAuOS0yIDJ2MTRjMCAxLjEuOSAyIDIgMmgxNGMxLjEgMCAyLS45IDItMlY1YzAtMS4xLS45LTItMi0yek04LjUgMThINlYxMGgyLjV2OHpNNy4yNSA4LjhjLS44IDAtMS40NS0uNjUtMS40NS0xLjQ1UzYuNDUgNS45IDcuMjUgNS45czEuNDUuNjUgMS40NSAxLjQ1LS42NSAxLjQ1LTEuNDUgMS40NXpNMTggMThoLTIuNXYtNC4yYzAtMS0uMDItMi4zLTEuNC0yLjMtMS40IDAtMS42IDEuMS0xLjYgMi4yVjE4SDEwdi04aDIuNHYxLjFoLjAzYy4zMy0uNjMgMS4xNS0xLjMgMi4zNy0xLjMgMi41MyAwIDMgMS42NyAzIDMuODNWMTh6Ii8%2BPC9zdmc%2B&color=0A66C2)
-![Portfolio](https://img.shields.io/badge/Personal_Portfolio-6E40C9?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0ZGRkZGRiIgZD0iTTkgNFY2SDVDMy45IDYgMyA2LjkgMyA4VjE5QzMgMjAuMSAzLjkgMjEgNSAyMUgxOUMyMC4xIDIxIDIxIDIwLjEgMjEgMTlWOEMyMSA2LjkgMjAuMSA2IDE5IDZIMTVWNEwxMyAySDExTDkgNFpNMTEgNEgxM1Y2SDExVjRaTTUgMTFIMTlWMTlINVYxMVoiLz48L3N2Zz4%3D&color=6E40C9)
+<a href="www.linkedin.com/in/daylin-lópez-duarte-4a5965458">
+  <img 
+      align="left" 
+      alt="LinkedIn"
+      title="LinkedIn" 
+      width="30px" 
+      style="padding-right: 10px;" 
+      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" 
+  />
+</a>
 
+<!--
+<a href="">
+  <img 
+      align="left" 
+      alt="Portfolio"
+      title="Portfolio" 
+      width="30px" 
+      style="padding-right: 10px;" 
+      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firefox/firefox-original.svg" 
+  />
+</a>
 -->
