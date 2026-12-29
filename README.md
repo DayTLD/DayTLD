@@ -37,7 +37,7 @@ Hi! I'm Daylin López and I'm currently pursuing a B.S. in Business Information 
 ---
 ### ✍️ Let's connect!
 
-<a href="www.linkedin.com/in/daylin-lópez-duarte-4a5965458">
+<a href="www.linkedin.com/in/daylin-lopez-duarte">
   <img 
       align="left" 
       alt="LinkedIn"
